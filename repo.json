@@ -10,7 +10,17 @@
       "downloadURL": "https://github.com/Fifoudu388/Spotify/releases/download/v7.5.2-spotify-9.2.10/EeveeSpotify-7.5.2-9.2.10.ipa",
       "iconURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSck1qtZCxEN54XdzSQKpcTHo6DFdA9vSjIxNBjoY9PIA&s",
       "developerName": "Spotify",
-      "localizedDescription": "Spotify modifié avec premium"
+      "localizedDescription": "Spotify modifié avec premium",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "buildVersion": "921003040",
+          "date": "2026-12-18T21:47:00Z",
+          "downloadURL": "https://github.com/Fifoudu388/Spotify/releases/download/v7.5.2-spotify-9.2.10/EeveeSpotify-7.5.2-9.2.10.ipa",
+          "size": 140192073,
+          "minOSVersion": "16.1"
+        }
+      ]
     },
     {
       "name": "PhotoRoom",
@@ -19,7 +29,15 @@
       "downloadURL": "https://archive.org/download/com.dr1ven.eraser_2026.11.01_und3fined/com.dr1ven.eraser_2026.11.01_und3fined.ipa",
       "iconURL": "https://fastsign.dev/tg-icon/binnichtaktivspas/135191.png",
       "developerName": "dr1ven",
-      "localizedDescription": "PhotoRoom modifié avec premium"
+      "localizedDescription": "PhotoRoom modifié avec premium",
+      "versions": [
+        {
+          "version": "2026.11.01",
+          "date": "2026-11-01T00:00:00Z",
+          "downloadURL": "https://archive.org/download/com.dr1ven.eraser_2026.11.01_und3fined/com.dr1ven.eraser_2026.11.01_und3fined.ipa",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ]
 }
