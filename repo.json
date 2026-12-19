@@ -16,6 +16,7 @@
           "version": "9.2.10",
           "buildVersion": "921003040",
           "date": "2026-12-18T21:47:00Z",
+          "localizedDescription": "EeveeSpotify 7.5.2 pour Spotify 9.2.10 : premium, paroles et téléchargements.",
           "downloadURL": "https://github.com/Fifoudu388/Spotify/releases/download/v7.5.2-spotify-9.2.10/EeveeSpotify-7.5.2-9.2.10.ipa",
           "size": 140192073,
           "minOSVersion": "16.1"
@@ -35,6 +36,7 @@
           "version": "2026.11.01",
           "buildVersion": "2215",
           "date": "2026-11-01T00:00:00Z",
+          "localizedDescription": "PhotoRoom modifié avec premium.",
           "downloadURL": "https://archive.org/download/com.dr1ven.eraser_2026.11.01_und3fined/com.dr1ven.eraser_2026.11.01_und3fined.ipa",
           "size": 140756755,
           "minOSVersion": "18.0"
